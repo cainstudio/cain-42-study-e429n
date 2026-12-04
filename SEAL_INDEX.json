@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e429n-authoritative-payloads-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e429n-authoritative-payloads-2026-11-27/",
+   "decision_id": "fd_aec06b06dd7e4d749b31dcc3",
+   "ip_flagged": 0,
+   "merkle_root": "5fd0c6d0ab2d44ec81db11cbad453f17d9baf245853c4694a38b71e425aed1a8",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000601",
+   "seal_number": 601,
+   "sealed_at": "2026-11-27T17:18:20Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  }
+ }
+}

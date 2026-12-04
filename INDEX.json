@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e429n-authoritative-payloads-2026-11-27",
+  "seal": "OMEGA-000000601",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-27T17:18:20Z",
+  "sealed_merkle_root": "5fd0c6d0ab2d44ec81db11cbad453f17d9baf245853c4694a38b71e425aed1a8",
+  "root_matches": true,
+  "study_verdict": "PAYLOAD_HASH_INTEGRITY_SUPPORTED"
+ }
+]
