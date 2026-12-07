@@ -1,0 +1,30 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 1,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 1,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "e429n-authoritative-payloads-2026-11-27",
+   "seal": "OMEGA-000000601",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_e429n_offline.py",
+   "tail": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  }
+ ]
+}
